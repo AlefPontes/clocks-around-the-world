@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relógio Digital</title>
+
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <div class="clocks-container" id="clocks-container"></div>
+
+    <div class="country-selector-container">
+      <label for="region">Região</label>
+      <select id="region" class="selector">
+        <option value="not-selected">Selecione uma região</option>
+      </select>
+
+      <label for="city">Cidade</label>
+      <select id="city" class="selector" disabled>
+        <option value="not-selected">Selecione uma cidade</option>
+      </select>
+    </div>
+    <button class="btn" id="add-clock-btn">Adicionar relógio</button>
+    <h2>Powered by <strong>Alef de Pontes</strong></h2>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

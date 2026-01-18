@@ -1,0 +1,1268 @@
+{
+  "Europe": [
+    {
+      "nome": "Andorra",
+      "zone": "Europe/Andorra"
+    },
+    {
+      "nome": "Astrakhan",
+      "zone": "Europe/Astrakhan"
+    },
+    {
+      "nome": "Athens",
+      "zone": "Europe/Athens"
+    },
+    {
+      "nome": "Belgrade",
+      "zone": "Europe/Belgrade"
+    },
+    {
+      "nome": "Berlin",
+      "zone": "Europe/Berlin"
+    },
+    {
+      "nome": "Brussels",
+      "zone": "Europe/Brussels"
+    },
+    {
+      "nome": "Bucharest",
+      "zone": "Europe/Bucharest"
+    },
+    {
+      "nome": "Budapest",
+      "zone": "Europe/Budapest"
+    },
+    {
+      "nome": "Chisinau",
+      "zone": "Europe/Chisinau"
+    },
+    {
+      "nome": "Dublin",
+      "zone": "Europe/Dublin"
+    },
+    {
+      "nome": "Gibraltar",
+      "zone": "Europe/Gibraltar"
+    },
+    {
+      "nome": "Helsinki",
+      "zone": "Europe/Helsinki"
+    },
+    {
+      "nome": "Istanbul",
+      "zone": "Europe/Istanbul"
+    },
+    {
+      "nome": "Kaliningrad",
+      "zone": "Europe/Kaliningrad"
+    },
+    {
+      "nome": "Kirov",
+      "zone": "Europe/Kirov"
+    },
+    {
+      "nome": "Kyiv",
+      "zone": "Europe/Kyiv"
+    },
+    {
+      "nome": "Lisbon",
+      "zone": "Europe/Lisbon"
+    },
+    {
+      "nome": "London",
+      "zone": "Europe/London"
+    },
+    {
+      "nome": "Madrid",
+      "zone": "Europe/Madrid"
+    },
+    {
+      "nome": "Malta",
+      "zone": "Europe/Malta"
+    },
+    {
+      "nome": "Minsk",
+      "zone": "Europe/Minsk"
+    },
+    {
+      "nome": "Moscow",
+      "zone": "Europe/Moscow"
+    },
+    {
+      "nome": "Paris",
+      "zone": "Europe/Paris"
+    },
+    {
+      "nome": "Prague",
+      "zone": "Europe/Prague"
+    },
+    {
+      "nome": "Riga",
+      "zone": "Europe/Riga"
+    },
+    {
+      "nome": "Rome",
+      "zone": "Europe/Rome"
+    },
+    {
+      "nome": "Samara",
+      "zone": "Europe/Samara"
+    },
+    {
+      "nome": "Saratov",
+      "zone": "Europe/Saratov"
+    },
+    {
+      "nome": "Simferopol",
+      "zone": "Europe/Simferopol"
+    },
+    {
+      "nome": "Sofia",
+      "zone": "Europe/Sofia"
+    },
+    {
+      "nome": "Tallinn",
+      "zone": "Europe/Tallinn"
+    },
+    {
+      "nome": "Tirane",
+      "zone": "Europe/Tirane"
+    },
+    {
+      "nome": "Ulyanovsk",
+      "zone": "Europe/Ulyanovsk"
+    },
+    {
+      "nome": "Vienna",
+      "zone": "Europe/Vienna"
+    },
+    {
+      "nome": "Vilnius",
+      "zone": "Europe/Vilnius"
+    },
+    {
+      "nome": "Volgograd",
+      "zone": "Europe/Volgograd"
+    },
+    {
+      "nome": "Warsaw",
+      "zone": "Europe/Warsaw"
+    },
+    {
+      "nome": "Zurich",
+      "zone": "Europe/Zurich"
+    }
+  ],
+  "Asia": [
+    {
+      "nome": "Almaty",
+      "zone": "Asia/Almaty"
+    },
+    {
+      "nome": "Amman",
+      "zone": "Asia/Amman"
+    },
+    {
+      "nome": "Anadyr",
+      "zone": "Asia/Anadyr"
+    },
+    {
+      "nome": "Aqtau",
+      "zone": "Asia/Aqtau"
+    },
+    {
+      "nome": "Aqtobe",
+      "zone": "Asia/Aqtobe"
+    },
+    {
+      "nome": "Ashgabat",
+      "zone": "Asia/Ashgabat"
+    },
+    {
+      "nome": "Atyrau",
+      "zone": "Asia/Atyrau"
+    },
+    {
+      "nome": "Baghdad",
+      "zone": "Asia/Baghdad"
+    },
+    {
+      "nome": "Baku",
+      "zone": "Asia/Baku"
+    },
+    {
+      "nome": "Bangkok",
+      "zone": "Asia/Bangkok"
+    },
+    {
+      "nome": "Barnaul",
+      "zone": "Asia/Barnaul"
+    },
+    {
+      "nome": "Beirut",
+      "zone": "Asia/Beirut"
+    },
+    {
+      "nome": "Bishkek",
+      "zone": "Asia/Bishkek"
+    },
+    {
+      "nome": "Chita",
+      "zone": "Asia/Chita"
+    },
+    {
+      "nome": "Colombo",
+      "zone": "Asia/Colombo"
+    },
+    {
+      "nome": "Damascus",
+      "zone": "Asia/Damascus"
+    },
+    {
+      "nome": "Dhaka",
+      "zone": "Asia/Dhaka"
+    },
+    {
+      "nome": "Dili",
+      "zone": "Asia/Dili"
+    },
+    {
+      "nome": "Dubai",
+      "zone": "Asia/Dubai"
+    },
+    {
+      "nome": "Dushanbe",
+      "zone": "Asia/Dushanbe"
+    },
+    {
+      "nome": "Famagusta",
+      "zone": "Asia/Famagusta"
+    },
+    {
+      "nome": "Gaza",
+      "zone": "Asia/Gaza"
+    },
+    {
+      "nome": "Hebron",
+      "zone": "Asia/Hebron"
+    },
+    {
+      "nome": "Ho Chi Minh",
+      "zone": "Asia/Ho_Chi_Minh"
+    },
+    {
+      "nome": "Hong Kong",
+      "zone": "Asia/Hong_Kong"
+    },
+    {
+      "nome": "Hovd",
+      "zone": "Asia/Hovd"
+    },
+    {
+      "nome": "Irkutsk",
+      "zone": "Asia/Irkutsk"
+    },
+    {
+      "nome": "Jakarta",
+      "zone": "Asia/Jakarta"
+    },
+    {
+      "nome": "Jayapura",
+      "zone": "Asia/Jayapura"
+    },
+    {
+      "nome": "Jerusalem",
+      "zone": "Asia/Jerusalem"
+    },
+    {
+      "nome": "Kabul",
+      "zone": "Asia/Kabul"
+    },
+    {
+      "nome": "Kamchatka",
+      "zone": "Asia/Kamchatka"
+    },
+    {
+      "nome": "Karachi",
+      "zone": "Asia/Karachi"
+    },
+    {
+      "nome": "Kathmandu",
+      "zone": "Asia/Kathmandu"
+    },
+    {
+      "nome": "Khandyga",
+      "zone": "Asia/Khandyga"
+    },
+    {
+      "nome": "Kolkata",
+      "zone": "Asia/Kolkata"
+    },
+    {
+      "nome": "Krasnoyarsk",
+      "zone": "Asia/Krasnoyarsk"
+    },
+    {
+      "nome": "Kuching",
+      "zone": "Asia/Kuching"
+    },
+    {
+      "nome": "Macau",
+      "zone": "Asia/Macau"
+    },
+    {
+      "nome": "Magadan",
+      "zone": "Asia/Magadan"
+    },
+    {
+      "nome": "Makassar",
+      "zone": "Asia/Makassar"
+    },
+    {
+      "nome": "Manila",
+      "zone": "Asia/Manila"
+    },
+    {
+      "nome": "Nicosia",
+      "zone": "Asia/Nicosia"
+    },
+    {
+      "nome": "Novokuznetsk",
+      "zone": "Asia/Novokuznetsk"
+    },
+    {
+      "nome": "Novosibirsk",
+      "zone": "Asia/Novosibirsk"
+    },
+    {
+      "nome": "Omsk",
+      "zone": "Asia/Omsk"
+    },
+    {
+      "nome": "Oral",
+      "zone": "Asia/Oral"
+    },
+    {
+      "nome": "Pontianak",
+      "zone": "Asia/Pontianak"
+    },
+    {
+      "nome": "Pyongyang",
+      "zone": "Asia/Pyongyang"
+    },
+    {
+      "nome": "Qatar",
+      "zone": "Asia/Qatar"
+    },
+    {
+      "nome": "Qostanay",
+      "zone": "Asia/Qostanay"
+    },
+    {
+      "nome": "Qyzylorda",
+      "zone": "Asia/Qyzylorda"
+    },
+    {
+      "nome": "Riyadh",
+      "zone": "Asia/Riyadh"
+    },
+    {
+      "nome": "Sakhalin",
+      "zone": "Asia/Sakhalin"
+    },
+    {
+      "nome": "Samarkand",
+      "zone": "Asia/Samarkand"
+    },
+    {
+      "nome": "Seoul",
+      "zone": "Asia/Seoul"
+    },
+    {
+      "nome": "Shanghai",
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "nome": "Singapore",
+      "zone": "Asia/Singapore"
+    },
+    {
+      "nome": "Srednekolymsk",
+      "zone": "Asia/Srednekolymsk"
+    },
+    {
+      "nome": "Taipei",
+      "zone": "Asia/Taipei"
+    },
+    {
+      "nome": "Tashkent",
+      "zone": "Asia/Tashkent"
+    },
+    {
+      "nome": "Tbilisi",
+      "zone": "Asia/Tbilisi"
+    },
+    {
+      "nome": "Tehran",
+      "zone": "Asia/Tehran"
+    },
+    {
+      "nome": "Thimphu",
+      "zone": "Asia/Thimphu"
+    },
+    {
+      "nome": "Tokyo",
+      "zone": "Asia/Tokyo"
+    },
+    {
+      "nome": "Tomsk",
+      "zone": "Asia/Tomsk"
+    },
+    {
+      "nome": "Ulaanbaatar",
+      "zone": "Asia/Ulaanbaatar"
+    },
+    {
+      "nome": "Urumqi",
+      "zone": "Asia/Urumqi"
+    },
+    {
+      "nome": "Ust-Nera",
+      "zone": "Asia/Ust-Nera"
+    },
+    {
+      "nome": "Vladivostok",
+      "zone": "Asia/Vladivostok"
+    },
+    {
+      "nome": "Yakutsk",
+      "zone": "Asia/Yakutsk"
+    },
+    {
+      "nome": "Yangon",
+      "zone": "Asia/Yangon"
+    },
+    {
+      "nome": "Yekaterinburg",
+      "zone": "Asia/Yekaterinburg"
+    },
+    {
+      "nome": "Yerevan",
+      "zone": "Asia/Yerevan"
+    }
+  ],
+  "Antarctica": [
+    {
+      "nome": "Casey",
+      "zone": "Antarctica/Casey"
+    },
+    {
+      "nome": "Davis",
+      "zone": "Antarctica/Davis"
+    },
+    {
+      "nome": "Macquarie",
+      "zone": "Antarctica/Macquarie"
+    },
+    {
+      "nome": "Mawson",
+      "zone": "Antarctica/Mawson"
+    },
+    {
+      "nome": "Palmer",
+      "zone": "Antarctica/Palmer"
+    },
+    {
+      "nome": "Rothera",
+      "zone": "Antarctica/Rothera"
+    },
+    {
+      "nome": "Troll",
+      "zone": "Antarctica/Troll"
+    },
+    {
+      "nome": "Vostok",
+      "zone": "Antarctica/Vostok"
+    }
+  ],
+  "America": [
+    {
+      "nome": "Adak",
+      "zone": "America/Adak"
+    },
+    {
+      "nome": "Anchorage",
+      "zone": "America/Anchorage"
+    },
+    {
+      "nome": "Araguaina",
+      "zone": "America/Araguaina"
+    },
+    {
+      "nome": "Asuncion",
+      "zone": "America/Asuncion"
+    },
+    {
+      "nome": "Bahia",
+      "zone": "America/Bahia"
+    },
+    {
+      "nome": "Bahia Banderas",
+      "zone": "America/Bahia_Banderas"
+    },
+    {
+      "nome": "Barbados",
+      "zone": "America/Barbados"
+    },
+    {
+      "nome": "Belem",
+      "zone": "America/Belem"
+    },
+    {
+      "nome": "Belize",
+      "zone": "America/Belize"
+    },
+    {
+      "nome": "Beulah",
+      "zone": "America/North_Dakota/Beulah"
+    },
+    {
+      "nome": "Boa Vista",
+      "zone": "America/Boa_Vista"
+    },
+    {
+      "nome": "Bogota",
+      "zone": "America/Bogota"
+    },
+    {
+      "nome": "Boise",
+      "zone": "America/Boise"
+    },
+    {
+      "nome": "Buenos Aires",
+      "zone": "America/Argentina/Buenos_Aires"
+    },
+    {
+      "nome": "Cambridge Bay",
+      "zone": "America/Cambridge_Bay"
+    },
+    {
+      "nome": "Campo Grande",
+      "zone": "America/Campo_Grande"
+    },
+    {
+      "nome": "Cancun",
+      "zone": "America/Cancun"
+    },
+    {
+      "nome": "Caracas",
+      "zone": "America/Caracas"
+    },
+    {
+      "nome": "Catamarca",
+      "zone": "America/Argentina/Catamarca"
+    },
+    {
+      "nome": "Cayenne",
+      "zone": "America/Cayenne"
+    },
+    {
+      "nome": "Center",
+      "zone": "America/North_Dakota/Center"
+    },
+    {
+      "nome": "Chicago",
+      "zone": "America/Chicago"
+    },
+    {
+      "nome": "Chihuahua",
+      "zone": "America/Chihuahua"
+    },
+    {
+      "nome": "Ciudad Juarez",
+      "zone": "America/Ciudad_Juarez"
+    },
+    {
+      "nome": "Cordoba",
+      "zone": "America/Argentina/Cordoba"
+    },
+    {
+      "nome": "Costa Rica",
+      "zone": "America/Costa_Rica"
+    },
+    {
+      "nome": "Coyhaique",
+      "zone": "America/Coyhaique"
+    },
+    {
+      "nome": "Cuiaba",
+      "zone": "America/Cuiaba"
+    },
+    {
+      "nome": "Danmarkshavn",
+      "zone": "America/Danmarkshavn"
+    },
+    {
+      "nome": "Dawson",
+      "zone": "America/Dawson"
+    },
+    {
+      "nome": "Dawson Creek",
+      "zone": "America/Dawson_Creek"
+    },
+    {
+      "nome": "Denver",
+      "zone": "America/Denver"
+    },
+    {
+      "nome": "Detroit",
+      "zone": "America/Detroit"
+    },
+    {
+      "nome": "Edmonton",
+      "zone": "America/Edmonton"
+    },
+    {
+      "nome": "Eirunepe",
+      "zone": "America/Eirunepe"
+    },
+    {
+      "nome": "El Salvador",
+      "zone": "America/El_Salvador"
+    },
+    {
+      "nome": "Fort Nelson",
+      "zone": "America/Fort_Nelson"
+    },
+    {
+      "nome": "Fortaleza",
+      "zone": "America/Fortaleza"
+    },
+    {
+      "nome": "Glace Bay",
+      "zone": "America/Glace_Bay"
+    },
+    {
+      "nome": "Goose Bay",
+      "zone": "America/Goose_Bay"
+    },
+    {
+      "nome": "Grand Turk",
+      "zone": "America/Grand_Turk"
+    },
+    {
+      "nome": "Guatemala",
+      "zone": "America/Guatemala"
+    },
+    {
+      "nome": "Guayaquil",
+      "zone": "America/Guayaquil"
+    },
+    {
+      "nome": "Guyana",
+      "zone": "America/Guyana"
+    },
+    {
+      "nome": "Halifax",
+      "zone": "America/Halifax"
+    },
+    {
+      "nome": "Havana",
+      "zone": "America/Havana"
+    },
+    {
+      "nome": "Hermosillo",
+      "zone": "America/Hermosillo"
+    },
+    {
+      "nome": "Indianapolis",
+      "zone": "America/Indiana/Indianapolis"
+    },
+    {
+      "nome": "Inuvik",
+      "zone": "America/Inuvik"
+    },
+    {
+      "nome": "Iqaluit",
+      "zone": "America/Iqaluit"
+    },
+    {
+      "nome": "Jamaica",
+      "zone": "America/Jamaica"
+    },
+    {
+      "nome": "Jujuy",
+      "zone": "America/Argentina/Jujuy"
+    },
+    {
+      "nome": "Juneau",
+      "zone": "America/Juneau"
+    },
+    {
+      "nome": "Knox",
+      "zone": "America/Indiana/Knox"
+    },
+    {
+      "nome": "La Paz",
+      "zone": "America/La_Paz"
+    },
+    {
+      "nome": "La Rioja",
+      "zone": "America/Argentina/La_Rioja"
+    },
+    {
+      "nome": "Lima",
+      "zone": "America/Lima"
+    },
+    {
+      "nome": "Los Angeles",
+      "zone": "America/Los_Angeles"
+    },
+    {
+      "nome": "Louisville",
+      "zone": "America/Kentucky/Louisville"
+    },
+    {
+      "nome": "Maceio",
+      "zone": "America/Maceio"
+    },
+    {
+      "nome": "Managua",
+      "zone": "America/Managua"
+    },
+    {
+      "nome": "Manaus",
+      "zone": "America/Manaus"
+    },
+    {
+      "nome": "Marengo",
+      "zone": "America/Indiana/Marengo"
+    },
+    {
+      "nome": "Martinique",
+      "zone": "America/Martinique"
+    },
+    {
+      "nome": "Matamoros",
+      "zone": "America/Matamoros"
+    },
+    {
+      "nome": "Mazatlan",
+      "zone": "America/Mazatlan"
+    },
+    {
+      "nome": "Mendoza",
+      "zone": "America/Argentina/Mendoza"
+    },
+    {
+      "nome": "Menominee",
+      "zone": "America/Menominee"
+    },
+    {
+      "nome": "Merida",
+      "zone": "America/Merida"
+    },
+    {
+      "nome": "Metlakatla",
+      "zone": "America/Metlakatla"
+    },
+    {
+      "nome": "Mexico City",
+      "zone": "America/Mexico_City"
+    },
+    {
+      "nome": "Miquelon",
+      "zone": "America/Miquelon"
+    },
+    {
+      "nome": "Moncton",
+      "zone": "America/Moncton"
+    },
+    {
+      "nome": "Monterrey",
+      "zone": "America/Monterrey"
+    },
+    {
+      "nome": "Montevideo",
+      "zone": "America/Montevideo"
+    },
+    {
+      "nome": "Monticello",
+      "zone": "America/Kentucky/Monticello"
+    },
+    {
+      "nome": "New Salem",
+      "zone": "America/North_Dakota/New_Salem"
+    },
+    {
+      "nome": "New York",
+      "zone": "America/New_York"
+    },
+    {
+      "nome": "Nome",
+      "zone": "America/Nome"
+    },
+    {
+      "nome": "Noronha",
+      "zone": "America/Noronha"
+    },
+    {
+      "nome": "Nuuk",
+      "zone": "America/Nuuk"
+    },
+    {
+      "nome": "Ojinaga",
+      "zone": "America/Ojinaga"
+    },
+    {
+      "nome": "Panama",
+      "zone": "America/Panama"
+    },
+    {
+      "nome": "Paramaribo",
+      "zone": "America/Paramaribo"
+    },
+    {
+      "nome": "Petersburg",
+      "zone": "America/Indiana/Petersburg"
+    },
+    {
+      "nome": "Phoenix",
+      "zone": "America/Phoenix"
+    },
+    {
+      "nome": "Port-au-Prince",
+      "zone": "America/Port-au-Prince"
+    },
+    {
+      "nome": "Porto Velho",
+      "zone": "America/Porto_Velho"
+    },
+    {
+      "nome": "Puerto Rico",
+      "zone": "America/Puerto_Rico"
+    },
+    {
+      "nome": "Punta Arenas",
+      "zone": "America/Punta_Arenas"
+    },
+    {
+      "nome": "Rankin Inlet",
+      "zone": "America/Rankin_Inlet"
+    },
+    {
+      "nome": "Recife",
+      "zone": "America/Recife"
+    },
+    {
+      "nome": "Regina",
+      "zone": "America/Regina"
+    },
+    {
+      "nome": "Resolute",
+      "zone": "America/Resolute"
+    },
+    {
+      "nome": "Rio Branco",
+      "zone": "America/Rio_Branco"
+    },
+    {
+      "nome": "Rio Gallegos",
+      "zone": "America/Argentina/Rio_Gallegos"
+    },
+    {
+      "nome": "Salta",
+      "zone": "America/Argentina/Salta"
+    },
+    {
+      "nome": "San Juan",
+      "zone": "America/Argentina/San_Juan"
+    },
+    {
+      "nome": "San Luis",
+      "zone": "America/Argentina/San_Luis"
+    },
+    {
+      "nome": "Santarem",
+      "zone": "America/Santarem"
+    },
+    {
+      "nome": "Santiago",
+      "zone": "America/Santiago"
+    },
+    {
+      "nome": "Santo Domingo",
+      "zone": "America/Santo_Domingo"
+    },
+    {
+      "nome": "Sao Paulo",
+      "zone": "America/Sao_Paulo"
+    },
+    {
+      "nome": "Scoresbysund",
+      "zone": "America/Scoresbysund"
+    },
+    {
+      "nome": "Sitka",
+      "zone": "America/Sitka"
+    },
+    {
+      "nome": "St Johns",
+      "zone": "America/St_Johns"
+    },
+    {
+      "nome": "Swift Current",
+      "zone": "America/Swift_Current"
+    },
+    {
+      "nome": "Tegucigalpa",
+      "zone": "America/Tegucigalpa"
+    },
+    {
+      "nome": "Tell City",
+      "zone": "America/Indiana/Tell_City"
+    },
+    {
+      "nome": "Thule",
+      "zone": "America/Thule"
+    },
+    {
+      "nome": "Tijuana",
+      "zone": "America/Tijuana"
+    },
+    {
+      "nome": "Toronto",
+      "zone": "America/Toronto"
+    },
+    {
+      "nome": "Tucuman",
+      "zone": "America/Argentina/Tucuman"
+    },
+    {
+      "nome": "Ushuaia",
+      "zone": "America/Argentina/Ushuaia"
+    },
+    {
+      "nome": "Vancouver",
+      "zone": "America/Vancouver"
+    },
+    {
+      "nome": "Vevay",
+      "zone": "America/Indiana/Vevay"
+    },
+    {
+      "nome": "Vincennes",
+      "zone": "America/Indiana/Vincennes"
+    },
+    {
+      "nome": "Whitehorse",
+      "zone": "America/Whitehorse"
+    },
+    {
+      "nome": "Winamac",
+      "zone": "America/Indiana/Winamac"
+    },
+    {
+      "nome": "Winnipeg",
+      "zone": "America/Winnipeg"
+    },
+    {
+      "nome": "Yakutat",
+      "zone": "America/Yakutat"
+    }
+  ],
+  "Pacific": [
+    {
+      "nome": "Apia",
+      "zone": "Pacific/Apia"
+    },
+    {
+      "nome": "Auckland",
+      "zone": "Pacific/Auckland"
+    },
+    {
+      "nome": "Bougainville",
+      "zone": "Pacific/Bougainville"
+    },
+    {
+      "nome": "Chatham",
+      "zone": "Pacific/Chatham"
+    },
+    {
+      "nome": "Easter",
+      "zone": "Pacific/Easter"
+    },
+    {
+      "nome": "Efate",
+      "zone": "Pacific/Efate"
+    },
+    {
+      "nome": "Fakaofo",
+      "zone": "Pacific/Fakaofo"
+    },
+    {
+      "nome": "Fiji",
+      "zone": "Pacific/Fiji"
+    },
+    {
+      "nome": "Galapagos",
+      "zone": "Pacific/Galapagos"
+    },
+    {
+      "nome": "Gambier",
+      "zone": "Pacific/Gambier"
+    },
+    {
+      "nome": "Guadalcanal",
+      "zone": "Pacific/Guadalcanal"
+    },
+    {
+      "nome": "Guam",
+      "zone": "Pacific/Guam"
+    },
+    {
+      "nome": "Honolulu",
+      "zone": "Pacific/Honolulu"
+    },
+    {
+      "nome": "Kanton",
+      "zone": "Pacific/Kanton"
+    },
+    {
+      "nome": "Kiritimati",
+      "zone": "Pacific/Kiritimati"
+    },
+    {
+      "nome": "Kosrae",
+      "zone": "Pacific/Kosrae"
+    },
+    {
+      "nome": "Kwajalein",
+      "zone": "Pacific/Kwajalein"
+    },
+    {
+      "nome": "Marquesas",
+      "zone": "Pacific/Marquesas"
+    },
+    {
+      "nome": "Nauru",
+      "zone": "Pacific/Nauru"
+    },
+    {
+      "nome": "Niue",
+      "zone": "Pacific/Niue"
+    },
+    {
+      "nome": "Norfolk",
+      "zone": "Pacific/Norfolk"
+    },
+    {
+      "nome": "Noumea",
+      "zone": "Pacific/Noumea"
+    },
+    {
+      "nome": "Pago Pago",
+      "zone": "Pacific/Pago_Pago"
+    },
+    {
+      "nome": "Palau",
+      "zone": "Pacific/Palau"
+    },
+    {
+      "nome": "Pitcairn",
+      "zone": "Pacific/Pitcairn"
+    },
+    {
+      "nome": "Port Moresby",
+      "zone": "Pacific/Port_Moresby"
+    },
+    {
+      "nome": "Rarotonga",
+      "zone": "Pacific/Rarotonga"
+    },
+    {
+      "nome": "Tahiti",
+      "zone": "Pacific/Tahiti"
+    },
+    {
+      "nome": "Tarawa",
+      "zone": "Pacific/Tarawa"
+    },
+    {
+      "nome": "Tongatapu",
+      "zone": "Pacific/Tongatapu"
+    }
+  ],
+  "Australia": [
+    {
+      "nome": "Adelaide",
+      "zone": "Australia/Adelaide"
+    },
+    {
+      "nome": "Brisbane",
+      "zone": "Australia/Brisbane"
+    },
+    {
+      "nome": "Broken Hill",
+      "zone": "Australia/Broken_Hill"
+    },
+    {
+      "nome": "Darwin",
+      "zone": "Australia/Darwin"
+    },
+    {
+      "nome": "Eucla",
+      "zone": "Australia/Eucla"
+    },
+    {
+      "nome": "Hobart",
+      "zone": "Australia/Hobart"
+    },
+    {
+      "nome": "Lindeman",
+      "zone": "Australia/Lindeman"
+    },
+    {
+      "nome": "Lord Howe",
+      "zone": "Australia/Lord_Howe"
+    },
+    {
+      "nome": "Melbourne",
+      "zone": "Australia/Melbourne"
+    },
+    {
+      "nome": "Perth",
+      "zone": "Australia/Perth"
+    },
+    {
+      "nome": "Sydney",
+      "zone": "Australia/Sydney"
+    }
+  ],
+  "Atlantic": [
+    {
+      "nome": "Azores",
+      "zone": "Atlantic/Azores"
+    },
+    {
+      "nome": "Bermuda",
+      "zone": "Atlantic/Bermuda"
+    },
+    {
+      "nome": "Canary",
+      "zone": "Atlantic/Canary"
+    },
+    {
+      "nome": "Cape Verde",
+      "zone": "Atlantic/Cape_Verde"
+    },
+    {
+      "nome": "Faroe",
+      "zone": "Atlantic/Faroe"
+    },
+    {
+      "nome": "Madeira",
+      "zone": "Atlantic/Madeira"
+    },
+    {
+      "nome": "South Georgia",
+      "zone": "Atlantic/South_Georgia"
+    },
+    {
+      "nome": "Stanley",
+      "zone": "Atlantic/Stanley"
+    }
+  ],
+  "Africa": [
+    {
+      "nome": "Abidjan",
+      "zone": "Africa/Abidjan"
+    },
+    {
+      "nome": "Algiers",
+      "zone": "Africa/Algiers"
+    },
+    {
+      "nome": "Bissau",
+      "zone": "Africa/Bissau"
+    },
+    {
+      "nome": "Cairo",
+      "zone": "Africa/Cairo"
+    },
+    {
+      "nome": "Casablanca",
+      "zone": "Africa/Casablanca"
+    },
+    {
+      "nome": "Ceuta",
+      "zone": "Africa/Ceuta"
+    },
+    {
+      "nome": "El Aaiun",
+      "zone": "Africa/El_Aaiun"
+    },
+    {
+      "nome": "Johannesburg",
+      "zone": "Africa/Johannesburg"
+    },
+    {
+      "nome": "Juba",
+      "zone": "Africa/Juba"
+    },
+    {
+      "nome": "Khartoum",
+      "zone": "Africa/Khartoum"
+    },
+    {
+      "nome": "Lagos",
+      "zone": "Africa/Lagos"
+    },
+    {
+      "nome": "Maputo",
+      "zone": "Africa/Maputo"
+    },
+    {
+      "nome": "Monrovia",
+      "zone": "Africa/Monrovia"
+    },
+    {
+      "nome": "Nairobi",
+      "zone": "Africa/Nairobi"
+    },
+    {
+      "nome": "Ndjamena",
+      "zone": "Africa/Ndjamena"
+    },
+    {
+      "nome": "Sao Tome",
+      "zone": "Africa/Sao_Tome"
+    },
+    {
+      "nome": "Tripoli",
+      "zone": "Africa/Tripoli"
+    },
+    {
+      "nome": "Tunis",
+      "zone": "Africa/Tunis"
+    },
+    {
+      "nome": "Windhoek",
+      "zone": "Africa/Windhoek"
+    }
+  ],
+  "Indian": [
+    {
+      "nome": "Chagos",
+      "zone": "Indian/Chagos"
+    },
+    {
+      "nome": "Maldives",
+      "zone": "Indian/Maldives"
+    },
+    {
+      "nome": "Mauritius",
+      "zone": "Indian/Mauritius"
+    }
+  ]
+}
